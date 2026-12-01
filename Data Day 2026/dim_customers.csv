@@ -1,0 +1,31 @@
+customer_id,customer_name,email,city,state,segment,signup_date
+1001,Aarav Mehta,aarav.mehta@example.com,Delhi,Delhi,Corporate,2024-04-24
+1002,Priya Nair,priya.nair@example.com,Kolkata,West Bengal,Small Business,2024-01-26
+1003,Rohan Verma,rohan.verma@example.com,Mumbai,Maharashtra,Consumer,2024-10-08
+1004,Sneha Kulkarni,,Pune,Maharashtra,Corporate,2024-09-07
+1005,Arjun Reddy,arjun.reddy@example.com,Hyderabad,Telangana,Small Business,2024-08-16
+1006,Ishita Jain,ishita.jain@example.com,Delhi,Delhi,Consumer,2024-05-22
+1007,Karthik Subramanian,karthik.subramanian@example.com,Kolkata,West Bengal,Corporate,2024-04-14
+1008,Divya Menon,divya.menon@example.com,Bengaluru,Karnataka,Small Business,2025-07-12
+1009,Vivek Sharma,vivek.sharma@example.com,Pune,Maharashtra,Consumer,2024-03-30
+1010,Ananya Das,ananya.das@example.com,Hyderabad,Telangana,Corporate,2025-03-08
+1011,Rahul Gupta,,Delhi,Delhi,Small Business,2024-02-02
+1012,Pooja Patel,pooja.patel@example.com,Ahmedabad,Gujarat,Consumer,2024-01-31
+1013,Manish Agarwal,manish.agarwal@example.com,Bengaluru,Karnataka,Corporate,2024-04-05
+1014,Lakshmi Iyer,lakshmi.iyer@example.com,Pune,Maharashtra,Small Business,2024-08-11
+1015,Imran Khan,imran.khan@example.com,Hyderabad,Telangana,Consumer,2024-08-26
+1016,Neha Singh,neha.singh@example.com,Chennai,Tamil Nadu,Corporate,2025-06-01
+1017,Siddharth Rao,siddharth.rao@example.com,Ahmedabad,Gujarat,Small Business,2024-01-28
+1018,Kavya Pillai,kavya.pillai@example.com,Bengaluru,Karnataka,Consumer,2025-07-28
+1019,Amit Joshi,,Pune,Maharashtra,Corporate,2024-07-22
+1020,Swati Bansal,swati.bansal@example.com,Mumbai,Maharashtra,Small Business,2025-07-12
+1021,Harsh Vora,harsh.vora@example.com,Chennai,Tamil Nadu,Consumer,2025-03-05
+1022,Meera Krishnan,meera.krishnan@example.com,Ahmedabad,Gujarat,Corporate,2024-08-13
+1023,Nikhil Chopra,nikhil.chopra@example.com,Bengaluru,Karnataka,Small Business,2025-04-04
+1024,Tanvi Desai,tanvi.desai@example.com,Kolkata,West Bengal,Consumer,2024-10-11
+1025,Faizal Ahmed,faizal.ahmed@example.com,Mumbai,Maharashtra,Corporate,2024-01-07
+1026,Geeta Pandey,geeta.pandey@example.com,Chennai,Tamil Nadu,Small Business,2024-06-12
+1027,Yash Malhotra,,Ahmedabad,Gujarat,Consumer,2025-03-08
+1028,Roshni Bose,roshni.bose@example.com,Delhi,Delhi,Corporate,2024-12-14
+1029,Deepak Naidu,deepak.naidu@example.com,Kolkata,West Bengal,Small Business,2024-10-11
+1030,Sana Shaikh,sana.shaikh@example.com,Mumbai,Maharashtra,Consumer,2024-06-08
